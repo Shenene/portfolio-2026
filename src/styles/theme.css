@@ -5,13 +5,19 @@
 @theme {
   /* Brand colors */
   --color-cream: #f4f2ed;
+  --color-projects-bg: #f8f6f1;
   --color-ivory: #f9f6f1;
   --color-navy: #1a2e4f;
   --color-charcoal: #444444;
   --color-gold: #b39348;
   --color-light-gold: #c2a45c;
   --color-bronze: #8a6f32;
+  --color-bronze-text: #846a2f;
+  --color-chip-bg: #e6e3dd;
   --color-divider: #e0e0e0;
+  --color-input-border: #78869a;
+  --color-input-placeholder: #65758a;
+  --color-form-error: #b91c1c;
 
   /* Typography */
   --font-heading: "Montserrat", "Segoe UI", sans-serif;
